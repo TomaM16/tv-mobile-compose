@@ -1,0 +1,26 @@
+# Gradle
+.gradle/
+build/
+
+# Kotlin Multiplatform
+**/build/
+**/.kotlin/
+
+# Android
+local.properties
+**/.idea/*
+!.idea/codeStyles
+!.idea/runConfigurations
+*.iml
+
+# iOS
+iosApp/Pods/
+iosApp/build/
+*.xcworkspace
+DerivedData/
+
+# macOS / Desktop
+*.DS_Store
+
+# Logs
+*.log
